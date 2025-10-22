@@ -1,0 +1,32 @@
+{
+	"contracts": {
+		"SubFlowSubscription": {
+			"source": "cadence/contracts/SubFlowSubscription.cdc",
+			"aliases": {
+				"testing": "0000000000000007"
+			}
+		}
+	},
+	"networks": {
+		"emulator": "127.0.0.1:3569",
+		"mainnet": "access.mainnet.nodes.onflow.org:9000",
+		"testing": "127.0.0.1:3569",
+		"testnet": "access.devnet.nodes.onflow.org:9000"
+	},
+	"accounts": {
+		"IYI": {
+			"address": "e1b306701bc5bef5",
+			"key": {
+				"type": "file",
+				"location": "IYI.pkey"
+			}
+		}
+	},
+	"deployments": {
+		"testnet": {
+			"IYI": [
+				"SubFlowSubscription"
+			]
+		}
+	}
+}
